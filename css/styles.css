@@ -1,0 +1,145 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css");
+
+/* Global */
+body {
+  font-family: Bashope, Arial, sans-serif;
+  padding-top: 70px;
+  background-color: #000000;
+  color: #d3d3d3;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #000000 !important;
+  border-bottom: 2px solid #DC9914;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.navbar-brand, .nav-link {
+  color: #d3d3d3 !important;
+}
+
+.navbar-brand:hover, .nav-link:hover {
+  color: #DC9914 !important;
+}
+
+/* Seções gerais */
+section {
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+
+/* Títulos */
+h2 {
+  color: #DC9914;
+  margin-bottom: 20px;
+}
+
+/* Apresentação */
+#apresentacao img,
+#carouselBanda img {
+  max-width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border: 2px solid #DC9914;
+  border-radius: 10px;
+}
+
+/* Tabela */
+.table-dark {
+  background-color: #1a1a1a;
+}
+
+.table-dark th {
+  background-color: #DC9914;
+  color: #000000;
+}
+
+.table-dark td, .table-dark th {
+  border: 1px solid #d3d3d3;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #d3d3d3;
+  color: #000000;
+}
+
+/* Formulário de Contato */
+#contactForm input, 
+#contactForm textarea {
+  background-color: #d3d3d3;
+  border: none;
+  color: #000000;
+}
+
+#contactForm button {
+  background-color: #DC9914;
+  border: none;
+  font-weight: bold;
+  color: #000000;
+}
+
+#contactForm button:hover {
+  background-color: #d3d3d3;
+  color: #000000;
+}
+
+/* Botão padrão */
+.btn-primary {
+  background-color: #DC9914;
+  border: none;
+  color: #000000;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background-color: #d3d3d3;
+  color: #000000;
+}
+
+/* Footer */
+footer {
+  background-color: #1a1a1a;
+  padding-top: 60px;
+  padding-bottom: 60px;
+  border-top: 2px solid #DC9914;
+}
+
+footer p, 
+footer a {
+  color: #DC9914;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* Utilitários */
+.font-golden {
+  color: #DC9914 !important;
+}
+
+.font-silver {
+  color: #d3d3d3 !important;
+}
+
+.bg-golden {
+  background-color: #DC9914 !important;
+  color: #000000 !important;
+}
+
+button {
+  background: #DC9914;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
