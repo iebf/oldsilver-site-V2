@@ -1,10 +1,64 @@
-<table id="agendaTable">
-  <thead>
-    <tr>
-      <th>Data</th>
-      <th>Evento</th>
-      <th>Local</th>
-    </tr>
-  </thead>
-  <tbody></tbody>
-</table>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Old Silver - Agenda de Shows</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-black">
+  <div class="container">
+    <a class="navbar-brand font-silver" href="index.html"><b>Old Silver</b></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link font-silver" href="index.html#apresentacao"><b>Apresentação</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link font-silver" href="agenda.html"><b>Agenda de Shows</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link font-silver" href="portifolio.html"><b>Portfólio</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link font-silver" href="merch.html"><b>Merch</b></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link font-silver" href="contato.html"><b>Contato</b></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="container-fluid d-flex align-items-center justify-content-center" style="min-height: 100vh; background-color: #000000; color: #d3d3d3; padding: 120px 0;">
+  <div class="row w-100">
+    <h2 class="text-center mb-5" style="color: #DC9914;">Agenda de Shows</h2>
+
+    <div class="table-responsive">
+      <table id="agendaTable" class="table table-dark table-hover text-center align-middle">
+        <thead style="background-color: #DC9914; color: #000000;">
+          <tr>
+            <th>Data</th>
+            <th>Evento</th>
+            <th>Local</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/agenda.js"></script>
+</body>
+</html>
